@@ -1,0 +1,9 @@
+Package: com.yourname.instaglassbar
+Name: InstaGlassBar (Instagram + YouTube)
+Depends: mobilesubstrate
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Liquid Glass floating tab bar for Instagram and YouTube (powered by LiquidGlassKit)
+Maintainer: you
+Author: you
+Section: Tweaks
